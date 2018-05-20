@@ -4,5 +4,10 @@ Welcome to the slambook wiki!
 * `./a.out`
 * `g++ -o helloSLAM helloSLAM.cpp`
 * `./helloSLAM `
-
-
+![make](https://github.com/josephchen5/slambook/blob/master/images/螢幕快照%202018-05-20%20上午11.29.04.png)
+* `cmake .`
+![cmake2](https://github.com/josephchen5/slambook/blob/master/images/螢幕快照%202018-05-20%20上午11.29.44.png)
+![cmake3](https://github.com/josephchen5/slambook/blob/master/images/螢幕快照%202018-05-20%20上午11.30.02.png)
+* `make`
+![make1](https://github.com/josephchen5/slambook/blob/master/images/螢幕快照%202018-05-20%20上午11.30.39.png)
+![make2](https://github.com/josephchen5/slambook/blob/master/images/螢幕快照%202018-05-20%20上午11.30.51.png)
