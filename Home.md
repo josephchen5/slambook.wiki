@@ -11,3 +11,7 @@ Welcome to the slambook wiki!
 * `make`
 ![make1](https://github.com/josephchen5/slambook/blob/master/images/螢幕快照%202018-05-20%20上午11.30.39.png)
 ![make2](https://github.com/josephchen5/slambook/blob/master/images/螢幕快照%202018-05-20%20上午11.30.51.png)
+* `mkdir build`
+* `cd build`
+* `cmake ..`
+* `make`
