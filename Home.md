@@ -22,6 +22,9 @@ Welcome to the slambook wiki!
 # useEigen
 * `sudo apt-get install libeigen3-dev`
 * `locate eigen3`
-
-
+* `mkdir build`
+* `cd build`
+* `cmake ..`
+* `make`
+* `./eigenMatrix `
 
