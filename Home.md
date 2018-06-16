@@ -20,4 +20,8 @@ Welcome to the slambook wiki!
 ![make4](https://github.com/josephchen5/slambook/blob/master/images/螢幕快照%202018-05-20%20下午1.10.48.png)
 
 # useEigen
+* `sudo apt-get install libeigen3-dev`
+* `locate eigen3`
+
+
 
