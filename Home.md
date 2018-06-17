@@ -38,3 +38,6 @@ Welcome to the slambook wiki!
 * `cmake ..`
 * `make `
 * `sudo make install `
+# imageBasics
+* `./imageBasics ubuntu.png `
+
