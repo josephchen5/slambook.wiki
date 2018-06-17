@@ -29,3 +29,12 @@ Welcome to the slambook wiki!
 * `make`
 * `./eigenMatrix `
 * `./eigenGeometry `
+# visualizeGeometry
+* `sudo apt-get install libglew-dev`
+### install pangolin
+* `cd [path-to-pangolin]`
+* `mkdir build`
+* `cd build`
+* `cmake ..`
+* `make `
+* `sudo make install `
