@@ -28,3 +28,4 @@ Welcome to the slambook wiki!
 * `cmake ..`
 * `make`
 * `./eigenMatrix `
+* `./eigenGeometry `
