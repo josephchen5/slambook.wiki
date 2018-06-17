@@ -40,4 +40,7 @@ Welcome to the slambook wiki!
 * `sudo make install `
 # imageBasics
 * `./imageBasics ubuntu.png `
+# joinMap
+* `./joinMap `
+* `pcl_viewer map.pcd `
 
